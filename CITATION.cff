@@ -1,0 +1,14 @@
+﻿cff-version: 1.2.0
+message: "If you use this code or these datasets, please cite the manuscript below."
+title: "A robust and efficient vehicle velocity estimation pipeline based on short-term memory with object simplification"
+authors:
+  - family-names: Tang
+    given-names: Jiuxuan
+  - family-names: Liu
+    given-names: Jingli
+  - family-names: Yang
+    given-names: Kezhou
+    orcid: "https://orcid.org/0000-0002-0000-0000"
+year: 2026
+type: software
+license: MIT

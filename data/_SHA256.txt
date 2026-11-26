@@ -1,0 +1,11 @@
+Zenodo record: 10.5281/zenodo.24548592
+MD5 checksums as published on the Zenodo record page:
+
+blender14k-ID data.zip   486.3 MB   a42282a17c34aae6fe8d7cbddc5ee391
+gaussian_noise_l1.zip      1.5 GB   087fc7ec795fbc122882b3e6db3ddb56
+gaussian_noise_l2.zip      2.1 GB   8849ffa9feacdc1b42f1eef93c7a82b8
+gaussian_noise_l3.zip      2.4 GB   d242a97cd5ff37f15539fe825f50b60b
+impulse.zip                2.1 GB   16c816a7d64b021294fbb5ca3757d215
+shot.zip                   1.4 GB   396effbb4b63090ace75ee1e8fbdcc43
+speckle.zip                1.7 GB   603c56dc273c69e20f685d31558ef196
+moving_mnist.zip          31.4 MB   4b428b783493fc4b62cdc66cb4fd1753

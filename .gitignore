@@ -1,0 +1,8 @@
+﻿__pycache__/
+*.py[cod]
+*.pth
+*.npy
+.DS_Store
+*.zip
+data/*.zip
+.ipynb_checkpoints/
